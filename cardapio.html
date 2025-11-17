@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cardápio</title>
+
+    <style>
+        body {
+            margin: 0;
+            padding: 0;
+            font-family: Arial, Helvetica, sans-serif;
+            background: #f5f5f5;
+            color: #333;
+        }
+
+        .header {
+            text-align: center;
+            padding: 40px 0;
+            background: #d62828;
+            color: #fff;
+            font-size: 32px;
+            font-weight: bold;
+            letter-spacing: 1px;
+        }
+
+        .categoria {
+            max-width: 900px;
+            margin: 40px auto;
+            padding: 0 20px;
+        }
+
+        .titulo-cat {
+            font-size: 26px;
+            font-weight: bold;
+            margin-bottom: 15px;
+            color: #d62828;
+            border-left: 6px solid #e76f51;
+            padding-left: 10px;
+        }
+
+        .item {
+            background: #fff;
+            border-radius: 12px;
+            padding: 20px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-bottom: 18px;
+            box-shadow: 0 6px 14px rgba(0,0,0,0.1);
+            transition: 0.3s;
+        }
+
+        .item:hover {
+            transform: scale(1.02);
+        }
+
+        .info {
+            max-width: 70%;
+        }
+
+        .nome {
+            font-size: 20px;
+            font-weight: bold;
+            color: #333;
+        }
+
+        .desc {
+            font-size: 14px;
+            color: #666;
+            margin-top: 4px;
+        }
+
+        .preco {
+            font-size: 20px;
+            font-weight: bold;
+            color: #2a9d8f;
+            min-width: 80px;
+            text-align: right;
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="header">📜 Cardápio do Restaurante</div>
+
+    <!-- MASSAS -->
+    <section class="categoria">
+        <div class="titulo-cat">🍝 Massas</div>
+
+        <div class="item">
+            <div class="info">
+                <div class="nome">Massa Especial da Casa</div>
+                <div class="desc">Massa artesanal com molho fresco de tomate e manjericão.</div>
+            </div>
+            <div class="preco">R$ 39,90</div>
+        </div>
+
+        <div class="item">
+            <div class="info">
+                <div class="nome">Fettuccine Alfredo</div>
+                <div class="desc">Molho cremoso de parmesão com toque de noz-moscada.</div>
+            </div>
+            <div class="preco">R$ 42,90</div>
+        </div>
+    </section>
+
+    <!-- LANCHES -->
+    <section class="categoria">
+        <div class="titulo-cat">🍔 Lanches</div>
+
+        <div class="item">
+            <div class="info">
+                <div class="nome">Burger da Casa</div>
+                <div class="desc">Hambúrguer artesanal, cheddar e pão brioche tostado.</div>
+            </div>
+            <div class="preco">R$ 29,90</div>
+        </div>
+
+        <div class="item">
+            <div class="info">
+                <div class="nome">Smash Bacon</div>
+                <div class="desc">Pão brioche, dois smashes, cheddar duplo e bacon crocante.</div>
+            </div>
+            <div class="preco">R$ 34,90</div>
+        </div>
+    </section>
+
+    <!-- SUSHI -->
+    <section class="categoria">
+        <div class="titulo-cat">🍣 Sushi</div>
+
+        <div class="item">
+            <div class="info">
+                <div class="nome">Combo Sushi 12 peças</div>
+                <div class="desc">Seleção de sushis frescos do chef.</div>
+            </div>
+            <div class="preco">R$ 49,90</div>
+        </div>
+
+        <div class="item">
+            <div class="info">
+                <div class="nome">Uramaki Filadélfia</div>
+                <div class="desc">Salmão, cream cheese e gergelim.</div>
+            </div>
+            <div class="preco">R$ 32,90</div>
+        </div>
+    </section>
+
+    <!-- SOBREMESAS -->
+    <section class="categoria">
+        <div class="titulo-cat">🍰 Sobremesas</div>
+
+        <div class="item">
+            <div class="info">
+                <div class="nome">Cheesecake</div>
+                <div class="desc">Cobertura de frutas vermelhas.</div>
+            </div>
+            <div class="preco">R$ 19,90</div>
+        </div>
+
+        <div class="item">
+            <div class="info">
+                <div class="nome">Petit Gâteau</div>
+                <div class="desc">Acompanha sorvete de creme.</div>
+            </div>
+            <div class="preco">R$ 22,90</div>
+        </div>
+    </section>
+
+</body>
+</html>

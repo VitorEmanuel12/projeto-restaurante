@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cards de Restaurante</title>
+    <style>
+        body {
+            margin: 0;
+            padding: 0;
+            font-family: Arial, Helvetica, sans-serif;
+            background: #f5f5f5;
+        }
+
+        .container {
+            max-width: 1100px;
+            margin: 40px auto;
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 25px;
+            padding: 0 20px;
+        }
+
+        .card {
+            background: #fff;
+            border-radius: 15px;
+            overflow: hidden;
+            box-shadow: 0 8px 20px rgba(0,0,0,0.15);
+            transition: transform 0.3s ease;
+        }
+
+        .card:hover {
+            transform: scale(1.04);
+        }
+
+        .card img {
+            width: 100%;
+            height: 200px;
+            object-fit: cover;
+        }
+
+        .conteudo {
+            padding: 20px;
+        }
+
+        .titulo {
+            font-size: 22px;
+            font-weight: bold;
+            color: #d62828;
+        }
+
+        .descricao {
+            color: #555;
+            margin: 10px 0 15px;
+            line-height: 1.5;
+        }
+
+        .preco {
+            font-size: 20px;
+            color: #2a9d8f;
+            font-weight: bold;
+        }
+
+        .botao {
+            margin-top: 15px;
+            display: inline-block;
+            padding: 12px 20px;
+            background: #e76f51;
+            color: #fff;
+            text-decoration: none;
+            border-radius: 8px;
+            transition: background 0.3s ease;
+        }
+
+        .botao:hover {
+            background: #d65b3e;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+
+        <!-- CARD 1 -->
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1604908177522-040a7071e5f5?auto=format&fit=crop&w=900&q=80">
+            <div class="conteudo">
+                <div class="titulo">🍝 Massa Especial</div>
+                <div class="descricao">Massa artesanal com molho fresco de tomate e manjericão.</div>
+                <div class="preco">R$ 39,90</div>
+                <a href="#" class="botao">Pedir Agora</a>
+            </div>
+        </div>
+
+        <!-- CARD 2 -->
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1550547660-d9450f859349?auto=format&fit=crop&w=900&q=80">
+            <div class="conteudo">
+                <div class="titulo">🍔 Burger da Casa</div>
+                <div class="descricao">Hambúrguer artesanal, queijo cheddar e pão brioche.</div>
+                <div class="preco">R$ 29,90</div>
+                <a href="#" class="botao">Pedir Agora</a>
+            </div>
+        </div>
+
+        <!-- CARD 3 -->
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1546069901-ba9599a7e63c?auto=format&fit=crop&w=900&q=80">
+            <div class="conteudo">
+                <div class="titulo">🥗 Salada Premium</div>
+                <div class="descricao">Mix de folhas, frango grelhado, molho especial da casa.</div>
+                <div class="preco">R$ 24,90</div>
+                <a href="#" class="botao">Pedir Agora</a>
+            </div>
+        </div>
+
+        <!-- CARD 4 -->
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1540189549336-e6e99c3679fe?auto=format&fit=crop&w=900&q=80">
+            <div class="conteudo">
+                <div class="titulo">🍕 Pizza Artesanal</div>
+                <div class="descricao">Massa fina, queijo mussarela e tomates italianos.</div>
+                <div class="preco">R$ 49,90</div>
+                <a href="#" class="botao">Pedir Agora</a>
+            </div>
+        </div>
+
+        <!-- CARD 5 -->
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1512058564366-18510be2db19?auto=format&fit=crop&w=900&q=80">
+            <div class="conteudo">
+                <div class="titulo">🍣 Sushi Combo</div>
+                <div class="descricao">Seleção especial de sushis frescos do chef.</div>
+                <div class="preco">R$ 59,90</div>
+                <a href="#" class="botao">Pedir Agora</a>
+            </div>
+        </div>
+
+        <!-- CARD 6 -->
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1547592180-85f173990554?auto=format&fit=crop&w=900&q=80">
+            <div class="conteudo">
+                <div class="titulo">🍰 Cheesecake</div>
+                <div class="descricao">Sobremesa cremosa com cobertura de frutas vermelhas.</div>
+                <div class="preco">R$ 19,90</div>
+                <a href="#" class="botao">Pedir Agora</a>
+            </div>
+        </div>
+
+    </div>
+
+</body>
+</html>
